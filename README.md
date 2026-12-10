@@ -123,3 +123,7 @@ python3 scripts/redact.py ~/.mountOS/workspace/tests/<run-id> <post-slug>/<run-i
 ```
 
 `--keep-storages` lists the hub storage IDs that the run used. `--rules` names the private rules file. The file lists the terms to replace and the files to leave out. It stays outside this repository, next to the label map. `--curated` leaves out the raw dumps that the rules file lists. The counter extracts and the `calls.csv.gz` files are made from the original run folder before the copy. `--exclude` leaves out one source file, relative to the run folder. The tool stops if a destination file already exists with different content. A repeat copy of the same run gives the same bytes, so new data (for example, a second cloud) can be added to a published run folder. The tool keeps its value-to-label map next to the original data, outside this repository.
+
+## License
+
+The data and documentation are licensed under [CC BY 4.0](LICENSE). Credit "mountOS" and link to the post or this repository. The scripts in `scripts/` are licensed under the [MIT License](scripts/LICENSE).
