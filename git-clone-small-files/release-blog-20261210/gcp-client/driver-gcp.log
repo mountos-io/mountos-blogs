@@ -1,0 +1,13 @@
+driver start 2026-12-10T08:15:46Z
+samplers started in /var/tmp/metrics-gcp
+PROOF gcp-obj-excl-wb rc=0 elapsed=24.37 flags=[--no-io-uring --metrics --exclusive / -o writeback_cache]
+PROOF gcp-obj-excl-nowb rc=0 elapsed=30.86 flags=[--no-io-uring --metrics --exclusive /]
+PROOF gcp-obj-shared-wb rc=0 elapsed=43.58 flags=[--no-io-uring --metrics -o writeback_cache]
+PROOF gcp-obj-shared-nowb rc=0 elapsed=50.84 flags=[--no-io-uring --metrics]
+PROOF gcp-blk-excl-wb rc=0 elapsed=27.01 flags=[--no-io-uring --metrics --exclusive / -o writeback_cache]
+PROOF gcp-blk-shared-wb rc=0 elapsed=42.92 flags=[--no-io-uring --metrics -o writeback_cache]
+matrix go start 2026-12-10T08:19:39Z
+matrix go end 2026-12-10T09:01:56Z
+matrix k8s start 2026-12-10T09:01:56Z
+matrix k8s end 2026-12-10T10:48:53Z
+driver done 2026-12-10T10:48:54Z

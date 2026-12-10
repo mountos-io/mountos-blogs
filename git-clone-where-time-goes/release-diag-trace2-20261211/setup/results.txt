@@ -1,0 +1,4 @@
+trace2 round 2026-12-11, GCP client c4a-standard-16, trace client (sha256 efcce285...), git 2.56.1, Go go1.27.4 pinned, GIT_TRACE2_EVENT with NESTING=10, exclusive writeback, volumes 29 (obj) and 30 (blk).
+DURABLE obj: 21.50 24.27 22.03 (median r3). blk: 26.36 24.98 26.85 (median r1). local clone: 14.48 14.42 14.36 (median r2).
+Proof: obj bytes_written_to_object_storage 610086122 bytes_written_to_storage_nodes 0; blk bytes_written_to_storage_nodes 610086122 bytes_written_to_object_storage 0 (all runs).
+Driver start 2026-12-10T20:52:00Z (host clock UTC).

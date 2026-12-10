@@ -1,0 +1,15 @@
+== volume 21
+{"id":21,"name":"blog-obj-aws-20261210","volumeType":"general","storage":{"id":3,"name":"s3-object-storage"},"region":{"id":2,"name":"us-west-2"},"encryption":false,"storageType":"object","versioning":{"contentWindowSeconds":60},"retention":{"dataDays":30,"graceDays":14,"forkGraceDays":1,"eventLogDays":0}}
+== volume 22
+{"id":22,"name":"blog-obj-gcp-20261210","volumeType":"general","storage":{"id":8,"name":"gcs-us-west1-object"},"region":{"id":2,"name":"us-west-2"},"encryption":false,"storageType":"object","versioning":{"contentWindowSeconds":60},"retention":{"dataDays":30,"graceDays":14,"forkGraceDays":1,"eventLogDays":0}}
+== volume 23
+{"id":23,"name":"blog-blk-aws-20261210","volumeType":"general","storage":{"id":4,"name":"block-storage"},"region":{"id":2,"name":"us-west-2"},"encryption":false,"storageType":"block","versioning":{"contentWindowSeconds":60},"retention":{"dataDays":30,"graceDays":14,"forkGraceDays":1,"eventLogDays":0}}
+== volume 24
+{"id":24,"name":"blog-blk-gcp-20261210","volumeType":"general","storage":{"id":12,"name":"gcs-us-west1-block"},"region":{"id":2,"name":"us-west-2"},"encryption":false,"storageType":"block","versioning":{"contentWindowSeconds":60},"retention":{"dataDays":30,"graceDays":14,"forkGraceDays":1,"eventLogDays":0}}
+
+== storages
+total 10
+12 gcs-us-west1-block block s3compatible https://storage.googleapis.com
+8 gcs-us-west1-object object s3compatible https://storage.googleapis.com
+4 block-storage block s3 https://s3.us-west-2.amazonaws.com
+3 s3-object-storage object s3 https://s3.us-west-2.amazonaws.com

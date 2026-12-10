@@ -1,0 +1,8 @@
+LABEL RUN=go-gcp-local-x-x-b12100819-r4 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:52:48Z
+RUN go-gcp-local-x-x go-gcp-local-x-x-b12100819-r4 clone=14.41 sync=0.07 DURABLE=14.48 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:53:33Z

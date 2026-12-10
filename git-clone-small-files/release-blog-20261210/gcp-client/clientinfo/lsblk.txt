@@ -1,0 +1,5 @@
+NAME          SIZE TYPE MOUNTPOINT MODEL
+zram0           8G disk [SWAP]     
+nvme0n1       200G disk            nvme_card-pd
+├─nvme0n1p1   100M part /boot/efi  
+└─nvme0n1p2 199.9G part /var       

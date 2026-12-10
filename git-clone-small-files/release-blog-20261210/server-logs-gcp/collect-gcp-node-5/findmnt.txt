@@ -1,0 +1,29 @@
+TARGET                         SOURCE      FSTYPE      OPTIONS
+/                              /dev/sda1   ext4        rw,relatime,discard,errors=remount-ro,commit=30
+├─/dev                         devtmpfs    devtmpfs    rw,nosuid,noexec,relatime,size=3566124k,nr_inodes=891531,mode=755,inode64
+│ ├─/dev/shm                   tmpfs       tmpfs       rw,nosuid,nodev,inode64
+│ ├─/dev/pts                   devpts      devpts      rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=000
+│ ├─/dev/mqueue                mqueue      mqueue      rw,nosuid,nodev,noexec,relatime
+│ └─/dev/hugepages             hugetlbfs   hugetlbfs   rw,nosuid,nodev,relatime,pagesize=2M
+├─/proc                        proc        proc        rw,nosuid,nodev,noexec,relatime
+│ └─/proc/sys/fs/binfmt_misc   systemd-1   autofs      rw,relatime,fd=32,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=613
+│   └─/proc/sys/fs/binfmt_misc binfmt_misc binfmt_misc rw,nosuid,nodev,noexec,relatime
+├─/sys                         sysfs       sysfs       rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/security       securityfs  securityfs  rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/cgroup             cgroup2     cgroup2     rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot
+│ ├─/sys/fs/pstore             none        pstore      rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/firmware/efi/efivars  efivarfs    efivarfs    rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/bpf                bpf         bpf         rw,nosuid,nodev,noexec,relatime,mode=700
+│ ├─/sys/kernel/debug          debugfs     debugfs     rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/tracing        tracefs     tracefs     rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/fuse/connections   fusectl     fusectl     rw,nosuid,nodev,noexec,relatime
+│ └─/sys/kernel/config         configfs    configfs    rw,nosuid,nodev,noexec,relatime
+├─/run                         tmpfs       tmpfs       rw,nosuid,nodev,size=1624932k,nr_inodes=819200,mode=755,inode64
+│ ├─/run/lock                  tmpfs       tmpfs       rw,nosuid,nodev,noexec,relatime,size=5120k,inode64
+│ └─/run/user/1001             tmpfs       tmpfs       rw,nosuid,nodev,relatime,size=812464k,nr_inodes=203116,mode=700,uid=1001,gid=1002,inode64
+├─/snap/core24/2307            /dev/loop0  squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/google-cloud-cli/525   /dev/loop1  squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/snapd/28332            /dev/loop2  squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/boot                        /dev/sda16  ext4        rw,relatime
+│ └─/boot/efi                  /dev/sda15  vfat        rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
+└─/mnt/blockcache              /dev/sdb    xfs         rw,nosuid,nodev,noexec,noatime,inode64,logbufs=8,logbsize=32k,noquota

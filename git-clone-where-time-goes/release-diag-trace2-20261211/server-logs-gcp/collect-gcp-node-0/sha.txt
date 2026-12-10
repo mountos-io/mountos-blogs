@@ -1,0 +1,1 @@
+06b74bafda72223c12324f7af41f48a7c6bfad8189fb65eec42e8ac9101ca535  /usr/local/bin/storage-node

@@ -1,0 +1,6 @@
+== blk
+
+Filesystem     Type  Size  Used Avail Use% Mounted on
+/dev/root      ext4  193G  4.0G  189G   3% /
+/dev/root      ext4  193G  4.0G  189G   3% /
+/sys/block/nvme0n1 [none] mq-deadline  nr_requests=63 rq_affinity=1

@@ -1,0 +1,2 @@
+metadata-node version 1.30.0
+gcserv version 1.30.0

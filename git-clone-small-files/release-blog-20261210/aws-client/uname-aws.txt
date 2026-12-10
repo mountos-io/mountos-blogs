@@ -1,0 +1,1 @@
+Linux aws-client.ip.host 7.0.0-1021-aws #22-Ubuntu SMP PREEMPT Wed Dec  2 15:48:54 UTC 2026 aarch64 GNU/Linux

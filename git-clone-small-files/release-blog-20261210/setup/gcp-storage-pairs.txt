@@ -1,0 +1,4 @@
+pair 1: gcp-node-0 (us-west1-a) + gcp-node-1 (us-west1-b)  different zones
+pair 2: gcp-node-2 (us-west1-a) + gcp-node-3 (us-west1-b)  different zones
+pair 3: gcp-node-4 (us-west1-a) + gcp-node-5 (us-west1-b)  different zones
+GCP client gcp-client: us-west1-a

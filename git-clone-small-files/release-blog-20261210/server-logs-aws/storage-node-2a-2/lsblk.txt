@@ -1,0 +1,5 @@
+NAME          SIZE TYPE MOUNTPOINT      MODEL                      SERIAL
+nvme0n1        30G disk                 Amazon Elastic Block Store disk-3
+├─nvme0n1p1    30G part /                                          
+└─nvme0n1p128  10M part /boot/efi                                  
+nvme1n1        50G disk /mnt/blockcache Amazon Elastic Block Store disk-4

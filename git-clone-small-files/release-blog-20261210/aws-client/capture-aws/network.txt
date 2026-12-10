@@ -1,0 +1,360 @@
+default iface ens5
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             aws-client.ip/20 metric 100 ip6-1/64 
+default via ip-1 dev ens5 proto dhcp src aws-client.ip metric 100 
+ip-2 via ip-1 dev ens5 proto dhcp src aws-client.ip metric 100 
+ip-3/20 dev ens5 proto kernel scope link src aws-client.ip metric 100 
+ip-1 dev ens5 proto dhcp scope link src aws-client.ip metric 100 
+== ethtool -i
+driver: ena
+version: 7.0.0-1021-aws
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:00:05.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: no
+supports-priv-flags: no
+== ethtool
+Settings for ens5:
+        Current message level: 0x000000f3 (243)
+                               drv probe ifdown ifup rx_err tx_err
+	Link detected: yes
+== channels
+Channel parameters for ens5:
+Pre-set maximums:
+RX:		n/a
+TX:		n/a
+Other:		n/a
+Combined:	16
+Current hardware settings:
+RX:		n/a
+TX:		n/a
+Other:		n/a
+Combined:	16
+== ring
+Ring parameters for ens5:
+Pre-set maximums:
+RX:			8192
+RX Mini:		n/a
+RX Jumbo:		n/a
+TX:			1024
+TX push buff len:	224
+HDS thresh:		n/a
+Current hardware settings:
+RX:			1024
+RX Mini:		n/a
+RX Jumbo:		n/a
+TX:			1024
+RX Buf Len:		n/a
+CQE Size:		n/a
+TX Push:		on
+RX Push:		off
+TX push buff len:	96
+TCP data split:		n/a
+HDS thresh:		n/a
+== coalesce
+Coalesce parameters for ens5:
+Adaptive RX: on  TX: n/a
+stats-block-usecs:	n/a
+sample-interval:	n/a
+pkt-rate-low:		n/a
+pkt-rate-high:		n/a
+
+rx-usecs:	20
+rx-frames:	n/a
+rx-usecs-irq:	n/a
+rx-frames-irq:	n/a
+
+tx-usecs:	64
+tx-frames:	n/a
+tx-usecs-irq:	n/a
+tx-frames-irq:	n/a
+
+rx-usecs-low:	n/a
+rx-frame-low:	n/a
+tx-usecs-low:	n/a
+tx-frame-low:	n/a
+
+rx-usecs-high:	n/a
+rx-frame-high:	n/a
+tx-usecs-high:	n/a
+tx-frame-high:	n/a
+
+CQE mode RX: n/a  TX: n/a
+
+tx-aggr-max-bytes:	n/a
+tx-aggr-max-frames:	n/a
+tx-aggr-time-usecs:	n/a
+
+== features
+Features for ens5:
+rx-checksumming: on
+tx-checksumming: on
+	tx-checksum-ipv4: on
+	tx-checksum-ip-generic: off [fixed]
+	tx-checksum-ipv6: off [fixed]
+	tx-checksum-fcoe-crc: off [fixed]
+	tx-checksum-sctp: off [fixed]
+scatter-gather: on
+	tx-scatter-gather: on
+	tx-scatter-gather-fraglist: off [fixed]
+tcp-segmentation-offload: off
+	tx-tcp-segmentation: off [fixed]
+	tx-tcp-ecn-segmentation: off [fixed]
+	tx-tcp-mangleid-segmentation: off [fixed]
+	tx-tcp6-segmentation: off [fixed]
+	tx-tcp-accecn-segmentation: off [fixed]
+generic-segmentation-offload: on
+generic-receive-offload: on
+large-receive-offload: off [fixed]
+rx-vlan-offload: off [fixed]
+tx-vlan-offload: off [fixed]
+ntuple-filters: off [fixed]
+receive-hashing: on
+highdma: on
+rx-vlan-filter: off [fixed]
+vlan-challenged: off [fixed]
+tx-gso-robust: off [fixed]
+tx-fcoe-segmentation: off [fixed]
+tx-gre-segmentation: off [fixed]
+tx-gre-csum-segmentation: off [fixed]
+tx-ipxip4-segmentation: off [fixed]
+tx-ipxip6-segmentation: off [fixed]
+tx-udp_tnl-segmentation: off [fixed]
+tx-udp_tnl-csum-segmentation: off [fixed]
+tx-gso-partial: off [fixed]
+tx-tunnel-remcsum-segmentation: off [fixed]
+tx-sctp-segmentation: off [fixed]
+tx-esp-segmentation: off [fixed]
+tx-udp-segmentation: off [fixed]
+tx-gso-list: off [fixed]
+tx-nocache-copy: off
+loopback: off [fixed]
+rx-fcs: off [fixed]
+rx-all: off [fixed]
+tx-vlan-stag-hw-insert: off [fixed]
+rx-vlan-stag-hw-parse: off [fixed]
+rx-vlan-stag-filter: off [fixed]
+l2-fwd-offload: off [fixed]
+hw-tc-offload: off [fixed]
+esp-hw-offload: off [fixed]
+esp-tx-csum-hw-offload: off [fixed]
+rx-udp_tunnel-port-offload: off [fixed]
+tls-hw-tx-offload: off [fixed]
+tls-hw-rx-offload: off [fixed]
+rx-gro-hw: off [fixed]
+tls-hw-record: off [fixed]
+rx-gro-list: off
+macsec-hw-offload: off [fixed]
+rx-udp-gro-forwarding: off
+== sysctl net
+net.core.rmem_max = 67108864
+net.core.wmem_max = 67108864
+net.ipv4.tcp_rmem = 4096	131072	67108864
+net.ipv4.tcp_wmem = 4096	65536	67108864
+net.ipv4.tcp_congestion_control = bbr
+net.core.default_qdisc = fq
+net.ipv4.tcp_mtu_probing = 1
+== qdisc
+qdisc mq 1: root 
+qdisc fq 0: parent 1:10 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:f limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:e limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:d limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:c limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:b limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:a limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:9 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:8 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:7 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:6 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:5 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:4 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:3 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:2 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+qdisc fq 0: parent 1:1 limit 10000p flow_limit 100p buckets 1024 orphan_mask 1023 bands 3 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 weights 589824 196608 65536 quantum 18030b initial_quantum 90150b low_rate_threshold 550Kbit refill_delay 40ms timer_slack 10us horizon 10s horizon_drop offload_horizon 0us 
+== ethtool -S (nonzero)
+     interface_up: 2
+     interface_down: 1
+     bw_out_allowance_exceeded: 51382
+     conntrack_allowance_available: 1641753
+     queue_0_tx_cnt: 6654
+     queue_0_tx_bytes: 12444140
+     queue_0_tx_napi_comp: 14572
+     queue_0_tx_tx_poll: 14581
+     queue_0_tx_doorbells: 4928
+     queue_0_tx_llq_buffer_copy: 4894
+     queue_0_tx_unmask_interrupt: 14572
+     queue_0_rx_cnt: 49071
+     queue_0_rx_bytes: 64979452
+     queue_0_rx_rx_copybreak_pkt: 3408
+     queue_0_rx_csum_good: 49027
+     queue_1_tx_cnt: 35180
+     queue_1_tx_bytes: 68218265
+     queue_1_tx_napi_comp: 17933
+     queue_1_tx_tx_poll: 17981
+     queue_1_tx_doorbells: 15496
+     queue_1_tx_llq_buffer_copy: 33197
+     queue_1_tx_unmask_interrupt: 17933
+     queue_1_rx_cnt: 63848
+     queue_1_rx_bytes: 81512024
+     queue_1_rx_rx_copybreak_pkt: 5058
+     queue_1_rx_csum_good: 63816
+     queue_2_tx_cnt: 10887
+     queue_2_tx_bytes: 5940828
+     queue_2_tx_napi_comp: 11725
+     queue_2_tx_tx_poll: 11730
+     queue_2_tx_doorbells: 10174
+     queue_2_tx_llq_buffer_copy: 2675
+     queue_2_tx_unmask_interrupt: 11725
+     queue_2_rx_cnt: 10643
+     queue_2_rx_bytes: 10311066
+     queue_2_rx_rx_copybreak_pkt: 2916
+     queue_2_rx_csum_good: 10611
+     queue_3_tx_cnt: 10138
+     queue_3_tx_bytes: 17254233
+     queue_3_tx_napi_comp: 9870
+     queue_3_tx_tx_poll: 9870
+     queue_3_tx_doorbells: 5322
+     queue_3_tx_llq_buffer_copy: 9324
+     queue_3_tx_unmask_interrupt: 9870
+     queue_3_rx_cnt: 9045
+     queue_3_rx_bytes: 953452
+     queue_3_rx_rx_copybreak_pkt: 8116
+     queue_3_rx_csum_good: 9021
+     queue_4_tx_cnt: 4109
+     queue_4_tx_bytes: 9542749
+     queue_4_tx_napi_comp: 4922
+     queue_4_tx_tx_poll: 4922
+     queue_4_tx_doorbells: 2711
+     queue_4_tx_llq_buffer_copy: 3596
+     queue_4_tx_unmask_interrupt: 4922
+     queue_4_rx_cnt: 3857
+     queue_4_rx_bytes: 1217051
+     queue_4_rx_rx_copybreak_pkt: 2428
+     queue_4_rx_csum_good: 3833
+     queue_5_tx_cnt: 63253
+     queue_5_tx_bytes: 95131580
+     queue_5_tx_napi_comp: 21267
+     queue_5_tx_tx_poll: 21271
+     queue_5_tx_doorbells: 36905
+     queue_5_tx_llq_buffer_copy: 47258
+     queue_5_tx_unmask_interrupt: 21267
+     queue_5_rx_cnt: 4299
+     queue_5_rx_bytes: 1686172
+     queue_5_rx_rx_copybreak_pkt: 2585
+     queue_5_rx_csum_good: 4276
+     queue_6_tx_cnt: 7380
+     queue_6_tx_bytes: 13953790
+     queue_6_tx_napi_comp: 6051
+     queue_6_tx_tx_poll: 6051
+     queue_6_tx_doorbells: 4362
+     queue_6_tx_llq_buffer_copy: 6264
+     queue_6_tx_unmask_interrupt: 6051
+     queue_6_rx_cnt: 5942
+     queue_6_rx_bytes: 1413291
+     queue_6_rx_rx_copybreak_pkt: 4351
+     queue_6_rx_csum_good: 5915
+     queue_7_tx_cnt: 10564
+     queue_7_tx_bytes: 8303732
+     queue_7_tx_napi_comp: 12078
+     queue_7_tx_tx_poll: 12079
+     queue_7_tx_doorbells: 9382
+     queue_7_tx_llq_buffer_copy: 3921
+     queue_7_tx_unmask_interrupt: 12078
+     queue_7_rx_cnt: 9957
+     queue_7_rx_bytes: 4837761
+     queue_7_rx_rx_copybreak_pkt: 6077
+     queue_7_rx_csum_good: 9927
+     queue_8_tx_cnt: 12772
+     queue_8_tx_bytes: 8966577
+     queue_8_tx_napi_comp: 15461
+     queue_8_tx_tx_poll: 15613
+     queue_8_tx_doorbells: 11145
+     queue_8_tx_llq_buffer_copy: 4563
+     queue_8_tx_unmask_interrupt: 15461
+     queue_8_rx_cnt: 68519
+     queue_8_rx_bytes: 86924359
+     queue_8_rx_rx_copybreak_pkt: 6309
+     queue_8_rx_csum_good: 68485
+     queue_9_tx_cnt: 10229
+     queue_9_tx_bytes: 46425185
+     queue_9_tx_napi_comp: 7634
+     queue_9_tx_tx_poll: 7666
+     queue_9_tx_doorbells: 6429
+     queue_9_tx_llq_buffer_copy: 9143
+     queue_9_tx_unmask_interrupt: 7634
+     queue_9_rx_cnt: 17600
+     queue_9_rx_bytes: 20310319
+     queue_9_rx_rx_copybreak_pkt: 2709
+     queue_9_rx_csum_good: 17576
+     queue_10_tx_cnt: 11198
+     queue_10_tx_bytes: 41301355
+     queue_10_tx_napi_comp: 8593
+     queue_10_tx_tx_poll: 8647
+     queue_10_tx_doorbells: 6501
+     queue_10_tx_llq_buffer_copy: 10230
+     queue_10_tx_unmask_interrupt: 8593
+     queue_10_rx_cnt: 24474
+     queue_10_rx_bytes: 29414617
+     queue_10_rx_rx_copybreak_pkt: 3563
+     queue_10_rx_csum_good: 24443
+     queue_11_tx_cnt: 111329
+     queue_11_tx_bytes: 117049678
+     queue_11_tx_napi_comp: 55900
+     queue_11_tx_tx_poll: 55907
+     queue_11_tx_doorbells: 73495
+     queue_11_tx_llq_buffer_copy: 61643
+     queue_11_tx_unmask_interrupt: 55900
+     queue_11_rx_cnt: 30391
+     queue_11_rx_bytes: 67092516
+     queue_11_rx_rx_copybreak_pkt: 5910
+     queue_11_rx_csum_good: 30361
+     queue_12_tx_cnt: 27367
+     queue_12_tx_bytes: 34770993
+     queue_12_tx_napi_comp: 18297
+     queue_12_tx_tx_poll: 18511
+     queue_12_tx_doorbells: 13513
+     queue_12_tx_llq_buffer_copy: 22706
+     queue_12_tx_unmask_interrupt: 18297
+     queue_12_rx_cnt: 125364
+     queue_12_rx_bytes: 170918165
+     queue_12_rx_rx_copybreak_pkt: 3824
+     queue_12_rx_csum_good: 125340
+     queue_13_tx_cnt: 8066
+     queue_13_tx_bytes: 30275864
+     queue_13_tx_napi_comp: 9158
+     queue_13_tx_tx_poll: 9177
+     queue_13_tx_doorbells: 5475
+     queue_13_tx_llq_buffer_copy: 7394
+     queue_13_tx_unmask_interrupt: 9158
+     queue_13_rx_cnt: 31596
+     queue_13_rx_bytes: 48965207
+     queue_13_rx_rx_copybreak_pkt: 3241
+     queue_13_rx_csum_good: 31567
+     queue_14_tx_cnt: 31440
+     queue_14_tx_bytes: 92579576
+     queue_14_tx_napi_comp: 7802
+     queue_14_tx_tx_poll: 7802
+     queue_14_tx_doorbells: 14531
+     queue_14_tx_llq_buffer_copy: 30639
+     queue_14_tx_unmask_interrupt: 7802
+     queue_14_rx_cnt: 5923
+     queue_14_rx_bytes: 2055242
+     queue_14_rx_rx_copybreak_pkt: 3627
+     queue_14_rx_csum_good: 5887
+     queue_15_tx_cnt: 13504
+     queue_15_tx_bytes: 44917696
+     queue_15_tx_napi_comp: 118361
+     queue_15_tx_tx_poll: 121439
+     queue_15_tx_doorbells: 10284
+     queue_15_tx_llq_buffer_copy: 8266
+     queue_15_tx_unmask_interrupt: 118361
+     queue_15_rx_cnt: 1294249
+     queue_15_rx_bytes: 1792695580
+     queue_15_rx_rx_copybreak_pkt: 47223
+     queue_15_rx_csum_good: 1294222
+     ena_admin_q_submitted_cmd: 219
+     ena_admin_q_completed_cmd: 219

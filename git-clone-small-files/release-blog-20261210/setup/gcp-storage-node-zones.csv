@@ -1,0 +1,7 @@
+name,zone,machine_type
+gcp-node-0,us-west1-a,n2-standard-2
+gcp-node-2,us-west1-a,n2-standard-2
+gcp-node-4,us-west1-a,n2-standard-2
+gcp-node-1,us-west1-b,n2-standard-2
+gcp-node-3,us-west1-b,n2-standard-2
+gcp-node-5,us-west1-b,n2-standard-2

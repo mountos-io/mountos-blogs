@@ -1,0 +1,320 @@
+default iface enp0s0
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s0           UP             ip-28/32 ip6-2/64 
+default via ip-29 dev enp0s0 proto dhcp src ip-28 metric 100 
+ip-29 dev enp0s0 proto dhcp scope link src ip-28 metric 100 
+== ethtool -i
+driver: gve
+version: 1.0.0
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:00:00.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: no
+supports-priv-flags: yes
+== ethtool
+Settings for enp0s0:
+	Supported ports: [  ]
+	Supported link modes:   Not reported
+	Supported pause frame use: No
+	Supports auto-negotiation: No
+	Supported FEC modes: Not reported
+	Advertised link modes:  Not reported
+	Advertised pause frame use: No
+	Advertised auto-negotiation: No
+	Advertised FEC modes: Not reported
+	Speed: 23000Mb/s
+	Duplex: Full
+	Auto-negotiation: off
+	Port: Twisted Pair
+	PHYAD: 0
+	Transceiver: internal
+	MDI-X: Unknown
+        Current message level: 0x00000005 (5)
+                               drv link
+	Link detected: yes
+== channels
+Channel parameters for enp0s0:
+Pre-set maximums:
+RX:		16
+TX:		16
+Other:		n/a
+Combined:	n/a
+Current hardware settings:
+RX:		16
+TX:		16
+Other:		n/a
+Combined:	n/a
+== ring
+Ring parameters for enp0s0:
+Pre-set maximums:
+RX:			4096
+RX Mini:		n/a
+RX Jumbo:		n/a
+TX:			4096
+TX push buff len:	n/a
+HDS thresh:		n/a
+Current hardware settings:
+RX:			1024
+RX Mini:		n/a
+RX Jumbo:		n/a
+TX:			1024
+RX Buf Len:		4096
+CQE Size:		n/a
+TX Push:		off
+RX Push:		off
+TX push buff len:	n/a
+TCP data split:		off
+HDS thresh:		n/a
+== coalesce
+Coalesce parameters for enp0s0:
+Adaptive RX: n/a  TX: n/a
+stats-block-usecs:	n/a
+sample-interval:	n/a
+pkt-rate-low:		n/a
+pkt-rate-high:		n/a
+
+rx-usecs:	20
+rx-frames:	n/a
+rx-usecs-irq:	n/a
+rx-frames-irq:	n/a
+
+tx-usecs:	50
+tx-frames:	n/a
+tx-usecs-irq:	n/a
+tx-frames-irq:	n/a
+
+rx-usecs-low:	n/a
+rx-frame-low:	n/a
+tx-usecs-low:	n/a
+tx-frame-low:	n/a
+
+rx-usecs-high:	n/a
+rx-frame-high:	n/a
+tx-usecs-high:	n/a
+tx-frame-high:	n/a
+
+CQE mode RX: n/a  TX: n/a
+
+tx-aggr-max-bytes:	n/a
+tx-aggr-max-frames:	n/a
+tx-aggr-time-usecs:	n/a
+
+rx-cqe-frames:		n/a
+rx-cqe-nsecs:		n/a
+
+== features
+Features for enp0s0:
+rx-checksumming: on
+tx-checksumming: on
+	tx-checksum-ipv4: off [fixed]
+	tx-checksum-ip-generic: on
+	tx-checksum-ipv6: off [fixed]
+	tx-checksum-fcoe-crc: off [fixed]
+	tx-checksum-sctp: off [fixed]
+scatter-gather: on
+	tx-scatter-gather: on
+	tx-scatter-gather-fraglist: off [fixed]
+tcp-segmentation-offload: on
+	tx-tcp-segmentation: on
+	tx-tcp-ecn-segmentation: on
+	tx-tcp-mangleid-segmentation: off
+	tx-tcp6-segmentation: on
+	tx-tcp-accecn-segmentation: off [fixed]
+generic-segmentation-offload: on
+generic-receive-offload: on
+large-receive-offload: off [fixed]
+rx-vlan-offload: off [fixed]
+tx-vlan-offload: off [fixed]
+ntuple-filters: off
+receive-hashing: on
+highdma: on
+rx-vlan-filter: off [fixed]
+vlan-challenged: off [fixed]
+tx-gso-robust: off [fixed]
+tx-fcoe-segmentation: off [fixed]
+tx-gre-segmentation: off [fixed]
+tx-gre-csum-segmentation: off [fixed]
+tx-ipxip4-segmentation: off [fixed]
+tx-ipxip6-segmentation: off [fixed]
+tx-udp_tnl-segmentation: off [fixed]
+tx-udp_tnl-csum-segmentation: off [fixed]
+tx-gso-partial: off [fixed]
+tx-tunnel-remcsum-segmentation: off [fixed]
+tx-sctp-segmentation: off [fixed]
+tx-esp-segmentation: off [fixed]
+tx-udp-segmentation: on
+tx-gso-list: off [fixed]
+tx-nocache-copy: off
+loopback: off [fixed]
+rx-fcs: off [fixed]
+rx-all: off [fixed]
+tx-vlan-stag-hw-insert: off [fixed]
+rx-vlan-stag-hw-parse: off [fixed]
+rx-vlan-stag-filter: off [fixed]
+l2-fwd-offload: off [fixed]
+hw-tc-offload: off [fixed]
+esp-hw-offload: off [fixed]
+esp-tx-csum-hw-offload: off [fixed]
+rx-udp_tunnel-port-offload: off [fixed]
+tls-hw-tx-offload: off [fixed]
+tls-hw-rx-offload: off [fixed]
+rx-gro-hw: on
+rx-gro-list: off
+macsec-hw-offload: off [fixed]
+rx-udp-gro-forwarding: off
+hsr-tag-ins-offload: off [fixed]
+== sysctl net
+net.core.rmem_max = 4194304
+net.core.wmem_max = 4194304
+net.ipv4.tcp_rmem = 4096	131072	33554432
+net.ipv4.tcp_wmem = 4096	16384	4194304
+net.ipv4.tcp_congestion_control = cubic
+net.core.default_qdisc = fq_codel
+net.ipv4.tcp_mtu_probing = 0
+== qdisc
+/usr/local/sbin/capture-machine.sh: line 22: tc: command not found
+== ethtool -S (nonzero)
+     rx_packets: 238414
+     tx_packets: 114361
+     rx_bytes: 1809683617
+     tx_bytes: 13461347
+     interface_up_cnt: 1
+     rx_posted_desc[0]: 387573
+     rx_completed_desc[0]: 386550
+     rx_consumed_desc[0]: 1023
+     rx_bytes[0]: 1258692528
+     rx_copybreak_pkt[0]: 18010
+     rx_copied_pkt[0]: 18010
+     rx_posted_desc[1]: 5060
+     rx_completed_desc[1]: 4037
+     rx_consumed_desc[1]: 1023
+     rx_bytes[1]: 1480833
+     rx_copybreak_pkt[1]: 3430
+     rx_copied_pkt[1]: 3430
+     rx_posted_desc[2]: 150886
+     rx_completed_desc[2]: 149863
+     rx_consumed_desc[2]: 1023
+     rx_bytes[2]: 453888246
+     rx_copybreak_pkt[2]: 2806
+     rx_copied_pkt[2]: 2806
+     rx_posted_desc[3]: 5614
+     rx_completed_desc[3]: 4591
+     rx_consumed_desc[3]: 1023
+     rx_bytes[3]: 7061400
+     rx_copybreak_pkt[3]: 2290
+     rx_copied_pkt[3]: 2290
+     rx_posted_desc[4]: 4918
+     rx_completed_desc[4]: 3895
+     rx_consumed_desc[4]: 1023
+     rx_bytes[4]: 4179189
+     rx_copybreak_pkt[4]: 2302
+     rx_copied_pkt[4]: 2302
+     rx_posted_desc[5]: 3747
+     rx_completed_desc[5]: 2724
+     rx_consumed_desc[5]: 1023
+     rx_bytes[5]: 579721
+     rx_copybreak_pkt[5]: 2436
+     rx_copied_pkt[5]: 2436
+     rx_posted_desc[6]: 10560
+     rx_completed_desc[6]: 9537
+     rx_consumed_desc[6]: 1023
+     rx_bytes[6]: 23159041
+     rx_copybreak_pkt[6]: 2650
+     rx_copied_pkt[6]: 2650
+     rx_posted_desc[7]: 3848
+     rx_completed_desc[7]: 2825
+     rx_consumed_desc[7]: 1023
+     rx_bytes[7]: 784375
+     rx_copybreak_pkt[7]: 2472
+     rx_copied_pkt[7]: 2472
+     rx_posted_desc[8]: 3998
+     rx_completed_desc[8]: 2975
+     rx_consumed_desc[8]: 1023
+     rx_bytes[8]: 626316
+     rx_copybreak_pkt[8]: 2667
+     rx_copied_pkt[8]: 2667
+     rx_posted_desc[9]: 3287
+     rx_completed_desc[9]: 2264
+     rx_consumed_desc[9]: 1023
+     rx_bytes[9]: 504492
+     rx_copybreak_pkt[9]: 2019
+     rx_copied_pkt[9]: 2019
+     rx_posted_desc[10]: 3545
+     rx_completed_desc[10]: 2522
+     rx_consumed_desc[10]: 1023
+     rx_bytes[10]: 477161
+     rx_copybreak_pkt[10]: 2292
+     rx_copied_pkt[10]: 2292
+     rx_posted_desc[11]: 3374
+     rx_completed_desc[11]: 2351
+     rx_consumed_desc[11]: 1023
+     rx_bytes[11]: 439057
+     rx_copybreak_pkt[11]: 2137
+     rx_copied_pkt[11]: 2137
+     rx_posted_desc[12]: 3421
+     rx_completed_desc[12]: 2398
+     rx_consumed_desc[12]: 1023
+     rx_bytes[12]: 443908
+     rx_copybreak_pkt[12]: 2187
+     rx_copied_pkt[12]: 2187
+     rx_posted_desc[13]: 3394
+     rx_completed_desc[13]: 2371
+     rx_consumed_desc[13]: 1023
+     rx_bytes[13]: 458960
+     rx_copybreak_pkt[13]: 2147
+     rx_copied_pkt[13]: 2147
+     rx_posted_desc[14]: 12888
+     rx_completed_desc[14]: 11865
+     rx_consumed_desc[14]: 1023
+     rx_bytes[14]: 36348419
+     rx_copybreak_pkt[14]: 2036
+     rx_copied_pkt[14]: 2036
+     rx_posted_desc[15]: 9446
+     rx_completed_desc[15]: 8423
+     rx_consumed_desc[15]: 1023
+     rx_bytes[15]: 20559971
+     rx_copybreak_pkt[15]: 2387
+     rx_copied_pkt[15]: 2387
+     tx_consumed_desc[0]: 759
+     tx_bytes[0]: 3036978
+     tx_consumed_desc[1]: 50
+     tx_bytes[1]: 159934
+     tx_consumed_desc[2]: 203
+     tx_bytes[2]: 1168128
+     tx_consumed_desc[3]: 958
+     tx_bytes[3]: 71447
+     tx_consumed_desc[4]: 229
+     tx_bytes[4]: 1073725
+     tx_consumed_desc[5]: 920
+     tx_bytes[5]: 66685
+     tx_consumed_desc[6]: 528
+     tx_bytes[6]: 197329
+     tx_consumed_desc[7]: 502
+     tx_bytes[7]: 2954306
+     tx_consumed_desc[8]: 59
+     tx_bytes[8]: 588721
+     tx_consumed_desc[9]: 388
+     tx_bytes[9]: 850526
+     tx_consumed_desc[10]: 644
+     tx_bytes[10]: 2486948
+     tx_consumed_desc[11]: 245
+     tx_bytes[11]: 281427
+     tx_consumed_desc[12]: 183
+     tx_bytes[12]: 159680
+     tx_consumed_desc[13]: 677
+     tx_bytes[13]: 85507
+     tx_consumed_desc[14]: 351
+     tx_bytes[14]: 161343
+     tx_consumed_desc[15]: 837
+     tx_bytes[15]: 118663
+     adminq_prod_cnt: 38
+     adminq_describe_device_cnt: 1
+     adminq_cfg_device_resources_cnt: 1
+     adminq_create_tx_queue_cnt: 16
+     adminq_create_rx_queue_cnt: 16
+     adminq_report_stats_cnt: 1
+     adminq_report_link_speed_cnt: 1
+     adminq_get_ptype_map_cnt: 1

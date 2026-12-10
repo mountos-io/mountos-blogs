@@ -1,0 +1,281 @@
+LABEL RUN=k8s-gcp-obj-excl-wb-b12100901-r1 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T09:01:56Z
+RUN k8s-gcp-obj-excl-wb k8s-gcp-obj-excl-wb-b12100901-r1 clone=50.35 sync=9.75 DURABLE=60.10 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:04:50Z
+LABEL RUN=k8s-gcp-obj-excl-nowb-b12100901-r1 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T09:04:50Z
+RUN k8s-gcp-obj-excl-nowb k8s-gcp-obj-excl-nowb-b12100901-r1 clone=46.91 sync=28.81 DURABLE=75.72 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:07:59Z
+LABEL RUN=k8s-gcp-obj-shared-wb-b12100901-r1 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T09:07:59Z
+RUN k8s-gcp-obj-shared-wb k8s-gcp-obj-shared-wb-b12100901-r1 clone=89.75 sync=0.09 DURABLE=89.84 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:11:22Z
+LABEL RUN=k8s-gcp-obj-shared-nowb-b12100901-r1 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T09:11:22Z
+RUN k8s-gcp-obj-shared-nowb k8s-gcp-obj-shared-nowb-b12100901-r1 clone=91.10 sync=0.12 DURABLE=91.22 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:14:46Z
+LABEL RUN=k8s-gcp-blk-excl-wb-b12100901-r1 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T09:14:46Z
+RUN k8s-gcp-blk-excl-wb k8s-gcp-blk-excl-wb-b12100901-r1 clone=60.28 sync=0.06 DURABLE=60.34 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:17:32Z
+LABEL RUN=k8s-gcp-blk-shared-wb-b12100901-r1 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T09:17:32Z
+RUN k8s-gcp-blk-shared-wb k8s-gcp-blk-shared-wb-b12100901-r1 clone=91.79 sync=0.04 DURABLE=91.83 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:20:50Z
+LABEL RUN=k8s-gcp-local-x-x-b12100901-r1 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T09:20:50Z
+RUN k8s-gcp-local-x-x k8s-gcp-local-x-x-b12100901-r1 clone=36.98 sync=0.74 DURABLE=37.72 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:23:05Z
+LABEL RUN=k8s-gcp-obj-excl-wb-b12100901-r2 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T09:23:05Z
+RUN k8s-gcp-obj-excl-wb k8s-gcp-obj-excl-wb-b12100901-r2 clone=52.06 sync=6.55 DURABLE=58.61 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:25:56Z
+LABEL RUN=k8s-gcp-obj-excl-nowb-b12100901-r2 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T09:25:56Z
+RUN k8s-gcp-obj-excl-nowb k8s-gcp-obj-excl-nowb-b12100901-r2 clone=49.03 sync=13.39 DURABLE=62.41 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:28:53Z
+LABEL RUN=k8s-gcp-obj-shared-wb-b12100901-r2 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T09:28:53Z
+RUN k8s-gcp-obj-shared-wb k8s-gcp-obj-shared-wb-b12100901-r2 clone=92.34 sync=0.12 DURABLE=92.45 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:32:20Z
+LABEL RUN=k8s-gcp-obj-shared-nowb-b12100901-r2 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T09:32:20Z
+RUN k8s-gcp-obj-shared-nowb k8s-gcp-obj-shared-nowb-b12100901-r2 clone=90.62 sync=0.12 DURABLE=90.74 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:35:44Z
+LABEL RUN=k8s-gcp-blk-excl-wb-b12100901-r2 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T09:35:44Z
+RUN k8s-gcp-blk-excl-wb k8s-gcp-blk-excl-wb-b12100901-r2 clone=55.23 sync=6.67 DURABLE=61.90 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:38:31Z
+LABEL RUN=k8s-gcp-blk-shared-wb-b12100901-r2 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T09:38:31Z
+RUN k8s-gcp-blk-shared-wb k8s-gcp-blk-shared-wb-b12100901-r2 clone=89.45 sync=0.04 DURABLE=89.49 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:41:46Z
+LABEL RUN=k8s-gcp-local-x-x-b12100901-r2 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T09:41:46Z
+RUN k8s-gcp-local-x-x k8s-gcp-local-x-x-b12100901-r2 clone=36.48 sync=0.90 DURABLE=37.39 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:44:00Z
+LABEL RUN=k8s-gcp-obj-excl-wb-b12100901-r3 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T09:44:01Z
+RUN k8s-gcp-obj-excl-wb k8s-gcp-obj-excl-wb-b12100901-r3 clone=47.39 sync=10.89 DURABLE=58.28 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:46:53Z
+LABEL RUN=k8s-gcp-obj-excl-nowb-b12100901-r3 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T09:46:53Z
+RUN k8s-gcp-obj-excl-nowb k8s-gcp-obj-excl-nowb-b12100901-r3 clone=50.56 sync=7.86 DURABLE=58.42 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:49:45Z
+LABEL RUN=k8s-gcp-obj-shared-wb-b12100901-r3 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T09:49:45Z
+RUN k8s-gcp-obj-shared-wb k8s-gcp-obj-shared-wb-b12100901-r3 clone=91.70 sync=0.07 DURABLE=91.77 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:53:11Z
+LABEL RUN=k8s-gcp-obj-shared-nowb-b12100901-r3 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T09:53:11Z
+RUN k8s-gcp-obj-shared-nowb k8s-gcp-obj-shared-nowb-b12100901-r3 clone=92.17 sync=0.09 DURABLE=92.26 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:56:37Z
+LABEL RUN=k8s-gcp-blk-excl-wb-b12100901-r3 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T09:56:37Z
+RUN k8s-gcp-blk-excl-wb k8s-gcp-blk-excl-wb-b12100901-r3 clone=61.42 sync=1.00 DURABLE=62.42 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:59:25Z
+LABEL RUN=k8s-gcp-blk-shared-wb-b12100901-r3 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T09:59:25Z
+RUN k8s-gcp-blk-shared-wb k8s-gcp-blk-shared-wb-b12100901-r3 clone=92.60 sync=0.04 DURABLE=92.64 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:02:43Z
+LABEL RUN=k8s-gcp-local-x-x-b12100901-r3 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T10:02:43Z
+RUN k8s-gcp-local-x-x k8s-gcp-local-x-x-b12100901-r3 clone=36.70 sync=0.77 DURABLE=37.46 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:04:58Z
+LABEL RUN=k8s-gcp-obj-excl-wb-b12100901-r4 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T10:04:58Z
+RUN k8s-gcp-obj-excl-wb k8s-gcp-obj-excl-wb-b12100901-r4 clone=45.43 sync=38.15 DURABLE=83.57 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:08:16Z
+LABEL RUN=k8s-gcp-obj-excl-nowb-b12100901-r4 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T10:08:16Z
+RUN k8s-gcp-obj-excl-nowb k8s-gcp-obj-excl-nowb-b12100901-r4 clone=51.96 sync=21.29 DURABLE=73.25 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:11:23Z
+LABEL RUN=k8s-gcp-obj-shared-wb-b12100901-r4 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T10:11:23Z
+RUN k8s-gcp-obj-shared-wb k8s-gcp-obj-shared-wb-b12100901-r4 clone=93.93 sync=4.11 DURABLE=98.04 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:14:55Z
+LABEL RUN=k8s-gcp-obj-shared-nowb-b12100901-r4 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T10:14:55Z
+RUN k8s-gcp-obj-shared-nowb k8s-gcp-obj-shared-nowb-b12100901-r4 clone=91.18 sync=0.14 DURABLE=91.32 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:18:20Z
+LABEL RUN=k8s-gcp-blk-excl-wb-b12100901-r4 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T10:18:20Z
+RUN k8s-gcp-blk-excl-wb k8s-gcp-blk-excl-wb-b12100901-r4 clone=53.80 sync=26.85 DURABLE=80.66 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:21:26Z
+LABEL RUN=k8s-gcp-blk-shared-wb-b12100901-r4 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T10:21:26Z
+RUN k8s-gcp-blk-shared-wb k8s-gcp-blk-shared-wb-b12100901-r4 clone=91.10 sync=0.07 DURABLE=91.16 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:24:43Z
+LABEL RUN=k8s-gcp-local-x-x-b12100901-r4 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T10:24:43Z
+RUN k8s-gcp-local-x-x k8s-gcp-local-x-x-b12100901-r4 clone=36.87 sync=0.68 DURABLE=37.55 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:26:58Z
+LABEL RUN=k8s-gcp-obj-excl-wb-b12100901-r5 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T10:26:58Z
+RUN k8s-gcp-obj-excl-wb k8s-gcp-obj-excl-wb-b12100901-r5 clone=50.43 sync=37.09 DURABLE=87.52 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:30:20Z
+LABEL RUN=k8s-gcp-obj-excl-nowb-b12100901-r5 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T10:30:20Z
+RUN k8s-gcp-obj-excl-nowb k8s-gcp-obj-excl-nowb-b12100901-r5 clone=49.72 sync=13.42 DURABLE=63.14 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:33:17Z
+LABEL RUN=k8s-gcp-obj-shared-wb-b12100901-r5 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T10:33:17Z
+RUN k8s-gcp-obj-shared-wb k8s-gcp-obj-shared-wb-b12100901-r5 clone=92.80 sync=0.07 DURABLE=92.87 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:36:43Z
+LABEL RUN=k8s-gcp-obj-shared-nowb-b12100901-r5 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T10:36:43Z
+RUN k8s-gcp-obj-shared-nowb k8s-gcp-obj-shared-nowb-b12100901-r5 clone=91.92 sync=3.16 DURABLE=95.08 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:40:13Z
+LABEL RUN=k8s-gcp-blk-excl-wb-b12100901-r5 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T10:40:13Z
+RUN k8s-gcp-blk-excl-wb k8s-gcp-blk-excl-wb-b12100901-r5 clone=56.12 sync=26.18 DURABLE=82.30 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:43:21Z
+LABEL RUN=k8s-gcp-blk-shared-wb-b12100901-r5 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T10:43:21Z
+RUN k8s-gcp-blk-shared-wb k8s-gcp-blk-shared-wb-b12100901-r5 clone=92.72 sync=0.04 DURABLE=92.76 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:46:39Z
+LABEL RUN=k8s-gcp-local-x-x-b12100901-r5 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T10:46:39Z
+RUN k8s-gcp-local-x-x k8s-gcp-local-x-x-b12100901-r5 clone=36.87 sync=0.72 DURABLE=37.59 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:48:53Z
+MATRIX_DONE

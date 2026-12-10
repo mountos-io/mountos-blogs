@@ -1,0 +1,6 @@
+start node_bytes_written_to_object_storage 2312814595
+start commits_on_two_nodes handle-2 46478
+start commits_on_one_node handle-2 0
+end node_bytes_written_to_object_storage 4370274865
+end commits_on_two_nodes handle-2 84435
+end commits_on_one_node handle-2 0

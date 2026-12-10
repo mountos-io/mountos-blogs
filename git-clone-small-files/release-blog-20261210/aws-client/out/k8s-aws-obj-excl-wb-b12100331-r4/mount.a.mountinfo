@@ -1,0 +1,1 @@
+120 29 0:56 / /mnt/cl rw,nosuid,nodev,relatime shared:315 - fuse.mountos mountos:blog-obj-aws-20261210 rw,user_id=0,group_id=0,default_permissions,allow_other,max_read=1048576

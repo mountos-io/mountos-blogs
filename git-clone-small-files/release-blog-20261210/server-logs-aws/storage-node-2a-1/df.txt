@@ -1,0 +1,2 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1     50G  7.8G   43G  16% /mnt/blockcache

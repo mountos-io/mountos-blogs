@@ -1,0 +1,145 @@
+# gcloud compute disks describe, captured 2026-12-10T10:56:21Z
+NAME             ZONE        TYPE                SIZE_GB  PROVISIONED_IOPS  PROVISIONED_THROUGHPUT  STATUS  USERS
+gcp-node-0        us-west1-a  pd-standard         30                                                 READY   ['gcp-node-0']
+gcp-node-2        us-west1-a  pd-standard         30                                                 READY   ['gcp-node-2']
+gcp-node-4        us-west1-a  pd-standard         30                                                 READY   ['gcp-node-4']
+gcp-node-cache-0  us-west1-a  pd-ssd              50                                                 READY   ['gcp-node-0']
+gcp-node-cache-2  us-west1-a  pd-ssd              50                                                 READY   ['gcp-node-2']
+gcp-node-cache-4  us-west1-a  pd-ssd              50                                                 READY   ['gcp-node-4']
+gcp-client  us-west1-a  hyperdisk-balanced  200      4200              440                     READY   ['gcp-client']
+NAME             ZONE        TYPE         SIZE_GB  PROVISIONED_IOPS  PROVISIONED_THROUGHPUT  STATUS  USERS
+gcp-node-1        us-west1-b  pd-standard  30                                                 READY   ['gcp-node-1']
+gcp-node-3        us-west1-b  pd-standard  30                                                 READY   ['gcp-node-3']
+gcp-node-5        us-west1-b  pd-standard  30                                                 READY   ['gcp-node-5']
+gcp-node-cache-1  us-west1-b  pd-ssd       50                                                 READY   ['gcp-node-1']
+gcp-node-cache-3  us-west1-b  pd-ssd       50                                                 READY   ['gcp-node-3']
+gcp-node-cache-5  us-west1-b  pd-ssd       50                                                 READY   ['gcp-node-5']
+
+=== gcp-node-0 (us-west1-a)
+architecture: X86_64
+name: gcp-node-0
+physicalBlockSizeBytes: '4096'
+sizeGb: '30'
+sourceImage: https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/images/ubuntu-2404-noble-amd64-v20261205
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/diskTypes/pd-standard
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/instances/gcp-node-0
+=== gcp-node-2 (us-west1-a)
+architecture: X86_64
+name: gcp-node-2
+physicalBlockSizeBytes: '4096'
+sizeGb: '30'
+sourceImage: https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/images/ubuntu-2404-noble-amd64-v20261205
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/diskTypes/pd-standard
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/instances/gcp-node-2
+=== gcp-node-4 (us-west1-a)
+architecture: X86_64
+name: gcp-node-4
+physicalBlockSizeBytes: '4096'
+sizeGb: '30'
+sourceImage: https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/images/ubuntu-2404-noble-amd64-v20261205
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/diskTypes/pd-standard
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/instances/gcp-node-4
+=== gcp-node-cache-0 (us-west1-a)
+name: gcp-node-cache-0
+physicalBlockSizeBytes: '4096'
+sizeGb: '50'
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/diskTypes/pd-ssd
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/instances/gcp-node-0
+=== gcp-node-cache-2 (us-west1-a)
+name: gcp-node-cache-2
+physicalBlockSizeBytes: '4096'
+sizeGb: '50'
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/diskTypes/pd-ssd
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/instances/gcp-node-2
+=== gcp-node-cache-4 (us-west1-a)
+name: gcp-node-cache-4
+physicalBlockSizeBytes: '4096'
+sizeGb: '50'
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/diskTypes/pd-ssd
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/instances/gcp-node-4
+=== gcp-client (us-west1-a)
+architecture: ARM64
+name: gcp-client
+physicalBlockSizeBytes: '4096'
+provisionedIops: '4200'
+provisionedThroughput: '440'
+sizeGb: '200'
+sourceImage: https://www.googleapis.com/compute/v1/projects/fedora-cloud/global/images/fedora-cloud-45-20261208-0-aarch64
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/diskTypes/hyperdisk-balanced
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/instances/gcp-client
+=== gcp-node-1 (us-west1-b)
+architecture: X86_64
+name: gcp-node-1
+physicalBlockSizeBytes: '4096'
+sizeGb: '30'
+sourceImage: https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/images/ubuntu-2404-noble-amd64-v20261205
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/diskTypes/pd-standard
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/instances/gcp-node-1
+=== gcp-node-3 (us-west1-b)
+architecture: X86_64
+name: gcp-node-3
+physicalBlockSizeBytes: '4096'
+sizeGb: '30'
+sourceImage: https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/images/ubuntu-2404-noble-amd64-v20261205
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/diskTypes/pd-standard
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/instances/gcp-node-3
+=== gcp-node-5 (us-west1-b)
+architecture: X86_64
+name: gcp-node-5
+physicalBlockSizeBytes: '4096'
+sizeGb: '30'
+sourceImage: https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/images/ubuntu-2404-noble-amd64-v20261205
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/diskTypes/pd-standard
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/instances/gcp-node-5
+=== gcp-node-cache-1 (us-west1-b)
+name: gcp-node-cache-1
+physicalBlockSizeBytes: '4096'
+sizeGb: '50'
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/diskTypes/pd-ssd
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/instances/gcp-node-1
+=== gcp-node-cache-3 (us-west1-b)
+name: gcp-node-cache-3
+physicalBlockSizeBytes: '4096'
+sizeGb: '50'
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/diskTypes/pd-ssd
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/instances/gcp-node-3
+=== gcp-node-cache-5 (us-west1-b)
+name: gcp-node-cache-5
+physicalBlockSizeBytes: '4096'
+sizeGb: '50'
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/diskTypes/pd-ssd
+users:
+- https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-b/instances/gcp-node-5
+disks:
+- boot: true
+  deviceName: persistent-disk-0
+  interface: NVME
+machineType: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/machineTypes/c4a-standard-16
+## bucket
+location: US-WEST1
+location_type: region
+name: bucket-blk-project
+## hub storages
+total 10
+12 gcs-us-west1-block block s3compatible https://storage.googleapis.com
+8 gcs-us-west1-object object s3compatible https://storage.googleapis.com
+4 block-storage block s3 https://s3.us-west-2.amazonaws.com
+3 s3-object-storage object s3 https://s3.us-west-2.amazonaws.com
+## GCS buckets (gcloud storage buckets list, 2026-12-10)
+bucket-blk-project         US-WEST1 region   (storage 12 gcs-us-west1-block, endpoint storage.googleapis.com)
+bucket-obj-project  US-WEST1 region   (object bucket; storage 8 gcs-us-west1-object is inferred to use it)
+## Hub read (verified 2026-12-10, read only)
+storage 8 gcs-us-west1-object: bucket=bucket-obj-project endpoint=https://storage.googleapis.com (bucket location US-WEST1 regional, verified)
+storage 12 gcs-us-west1-block: bucket=bucket-blk-project endpoint=https://storage.googleapis.com

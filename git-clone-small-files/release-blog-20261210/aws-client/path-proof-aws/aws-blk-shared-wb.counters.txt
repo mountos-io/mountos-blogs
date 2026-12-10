@@ -1,0 +1,5 @@
+before bytes_read_from_object_storage 0
+before bytes_range_read_from_object_storage 0
+before bytes_written_to_object_storage 0
+before bytes_read_from_storage_nodes 0
+before bytes_written_to_storage_nodes 0

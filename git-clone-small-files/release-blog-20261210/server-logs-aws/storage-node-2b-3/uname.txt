@@ -1,0 +1,1 @@
+Linux storage-node-2b-3.ip.host.us-west-2.compute.internal 6.1.180-225.360.amzn2023.aarch64 #1 SMP Fri Aug  7 21:18:45 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux

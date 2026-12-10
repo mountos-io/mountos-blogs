@@ -1,0 +1,5 @@
+total 10
+12 gcs-us-west1-block block s3compatible https://storage.googleapis.com
+8 gcs-us-west1-object object s3compatible https://storage.googleapis.com
+4 block-storage block s3 https://s3.us-west-2.amazonaws.com
+3 s3-object-storage object s3 https://s3.us-west-2.amazonaws.com

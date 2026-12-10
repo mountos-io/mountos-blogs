@@ -1,0 +1,1 @@
+244 46 0:63 / /mnt/cl rw,nosuid,nodev,relatime shared:338 - fuse.mountos mountos:trace2-obj-20261211 rw,user_id=0,group_id=0,default_permissions,allow_other,max_read=1048576

@@ -1,0 +1,3 @@
+end node_bytes_written_to_object_storage 316524581
+end commits_on_two_nodes handle-1 8069
+end commits_on_one_node handle-1 0

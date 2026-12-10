@@ -1,0 +1,7 @@
+LABEL RUN=trace-go-blk-excl-wb-r1 FLOW=blk flags=[--no-io-uring --metrics --exclusive / -o writeback_cache]
+kernel=7.3.8-300.fc45.aarch64 nproc=16 git=git version 2.56.1
+mountos=mountos 1.31.0 sha256=efcce285abb1c187
+start 2026-12-10T20:53:19Z
+RUN trace-go-blk-excl-wb trace-go-blk-excl-wb-r1 clone=26.29 sync=0.07 DURABLE=26.36 git_rc=0 sync_rc=0 trace_rc=0 trace_bytes=12885075 trace2_bytes=23799
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652
+end 2026-12-10T20:53:47Z

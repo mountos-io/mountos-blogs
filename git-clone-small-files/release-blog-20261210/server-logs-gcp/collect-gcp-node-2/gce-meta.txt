@@ -1,0 +1,4 @@
+machine-type: projects/000000000000/machineTypes/n2-standard-2
+zone: projects/000000000000/zones/us-west1-a
+name: gcp-node-2
+cpu-platform: Intel Cascade Lake

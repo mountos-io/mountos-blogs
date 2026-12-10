@@ -1,0 +1,10 @@
+NAME      SIZE TYPE MOUNTPOINT                 MODEL
+loop0    66.8M loop /snap/core24/2307          
+loop1    32.5M loop /snap/snapd/28332          
+loop2   274.7M loop /snap/google-cloud-cli/525 
+sda        30G disk                            PersistentDisk
+├─sda1     29G part /                          
+├─sda14     4M part                            
+├─sda15   106M part /boot/efi                  
+└─sda16   913M part /boot                      
+sdb        50G disk /mnt/blockcache            PersistentDisk

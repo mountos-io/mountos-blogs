@@ -1,0 +1,12 @@
+storage-node-2a-3	/dev/sdf	gp3	50	3000	125	True
+storage-node-2a-1	/dev/sdf	gp3	50	3000	125	True
+storage-node-2a-2	/dev/sdf	gp3	50	3000	125	True
+storage-node-2b-1	/dev/xvda	gp3	30	3000	125	True
+storage-node-2b-3	/dev/sdf	gp3	50	3000	125	True
+storage-node-2b-3	/dev/xvda	gp3	30	3000	125	True
+storage-node-2a-2	/dev/xvda	gp3	30	3000	125	True
+storage-node-2b-2	/dev/sdf	gp3	50	3000	125	True
+storage-node-2a-1	/dev/xvda	gp3	30	3000	125	True
+storage-node-2b-1	/dev/sdf	gp3	50	3000	125	True
+storage-node-2b-2	/dev/xvda	gp3	30	3000	125	True
+storage-node-2a-3	/dev/xvda	gp3	30	3000	125	True

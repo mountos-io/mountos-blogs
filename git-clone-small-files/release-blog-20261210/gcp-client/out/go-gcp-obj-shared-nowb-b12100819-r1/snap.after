@@ -1,0 +1,21 @@
+2026-12-10T08:24:20Z
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:   16503     144    0    0    0     0          0         0    16503     144    0    0    0     0       0          0
+enp0s0: 3756099860 2285827    0    0    0     0          0         0 6350250156  931616    0    0    0     0       0          0
+ 259       0 nvme0n1 31836 2058 10603576 47227 555951 24884 36581201 1793094 0 256522 1842535 2430 0 55712800 1172 14965 1041
+ 259       1 nvme0n1p1 105 0 6312 91 1 0 1 4 0 47 95 0 0 0 0 0 0
+ 259       2 nvme0n1p2 31539 2058 10590544 47053 555931 24876 36581096 1793086 0 113391 1841311 2430 0 55712800 1172 0 0
+ 251       0 zram0 112 0 4672 1 1 0 8 0 0 1 1 0 0 0 0 0 0
+some avg10=0.00 avg60=0.00 avg300=0.00 total=2274130
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+some avg10=0.70 avg60=2.91 avg300=2.96 total=34877155
+full avg10=0.70 avg60=2.89 avg300=2.92 total=34573421
+MemTotal:       65689360 kB
+MemFree:        62788496 kB
+MemAvailable:   63934220 kB
+Buffers:               8 kB
+Cached:          1639796 kB
+SwapCached:            0 kB
+Active:           683980 kB
+Inactive:        1638768 kB

@@ -1,0 +1,8 @@
+LABEL RUN=go-gcp-obj-shared-nowb-b12100819-r2 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:31:57Z
+RUN go-gcp-obj-shared-nowb go-gcp-obj-shared-nowb-b12100819-r2 clone=42.38 sync=0.24 DURABLE=42.62 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:33:20Z

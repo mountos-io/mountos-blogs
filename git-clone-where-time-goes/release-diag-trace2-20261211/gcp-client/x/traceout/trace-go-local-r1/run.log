@@ -1,0 +1,7 @@
+LABEL RUN=trace-go-local-r1 FLOW=local flags=[--no-io-uring --metrics --exclusive / -o writeback_cache]
+kernel=7.3.8-300.fc45.aarch64 nproc=16 git=git version 2.56.1
+mountos=mountos 1.31.0 sha256=efcce285abb1c187
+start 2026-12-10T20:54:44Z
+RUN trace-go-local trace-go-local-r1 clone=14.42 sync=0.06 DURABLE=14.48 git_rc=0 sync_rc=0 trace_rc=NA trace_bytes=0 trace2_bytes=23818
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652
+end 2026-12-10T20:54:59Z

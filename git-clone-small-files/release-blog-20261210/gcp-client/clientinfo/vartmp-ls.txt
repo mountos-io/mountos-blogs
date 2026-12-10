@@ -1,0 +1,12 @@
+capture-gcp
+clientinfo
+driver-gcp.log
+localdisk
+metrics-gcp
+out
+path-proof-gcp
+src
+systemd-private-boot-1-chronyd.service-3Z3Lp2
+systemd-private-boot-1-dbus-broker.service-Dui7Ad
+systemd-private-boot-1-NetworkManager.service-qsf0Eh
+systemd-private-boot-1-systemd-logind.service-DZY8fO

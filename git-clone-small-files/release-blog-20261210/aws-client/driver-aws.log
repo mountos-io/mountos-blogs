@@ -1,0 +1,13 @@
+driver start 2026-12-10T02:37:31Z
+samplers started in /var/tmp/metrics-aws
+PROOF aws-obj-excl-wb rc=0 elapsed=30.56 flags=[--no-io-uring --metrics --exclusive / -o writeback_cache]
+PROOF aws-obj-excl-nowb rc=0 elapsed=32.21 flags=[--no-io-uring --metrics --exclusive /]
+PROOF aws-obj-shared-wb rc=0 elapsed=40.57 flags=[--no-io-uring --metrics -o writeback_cache]
+PROOF aws-obj-shared-nowb rc=0 elapsed=43.43 flags=[--no-io-uring --metrics]
+PROOF aws-blk-excl-wb rc=0 elapsed=33.34 flags=[--no-io-uring --metrics --exclusive / -o writeback_cache]
+PROOF aws-blk-shared-wb rc=0 elapsed=41.86 flags=[--no-io-uring --metrics -o writeback_cache]
+matrix go start 2026-12-10T02:41:27Z
+matrix go end 2026-12-10T03:31:14Z
+matrix k8s start 2026-12-10T03:31:14Z
+matrix k8s end 2026-12-10T05:49:52Z
+driver done 2026-12-10T05:49:54Z

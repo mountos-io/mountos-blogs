@@ -1,0 +1,8 @@
+LABEL RUN=go-aws-blk-excl-wb-b12100241-r3 FLOW=blk MODE=excl WB=wb
+kernel=7.0.0-1021-aws nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T03:07:14Z
+RUN go-aws-blk-excl-wb go-aws-blk-excl-wb-b12100241-r3 clone=33.23 sync=0.09 DURABLE=33.32 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T03:08:33Z

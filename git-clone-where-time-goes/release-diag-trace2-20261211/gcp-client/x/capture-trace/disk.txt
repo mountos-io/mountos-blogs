@@ -1,0 +1,14 @@
+== blk
+NAME          SIZE TYPE FSTYPE MOUNTPOINTS MODEL        ROTA SCHED
+zram0           8G disk swap   [SWAP]                      0 
+nvme0n1       200G disk                    nvme_card-pd    0 none
+├─nvme0n1p1   100M part vfat   /boot/efi                   0 none
+└─nvme0n1p2 199.9G part btrfs  /var                        0 none
+                               /boot                         
+                               /home                         
+                               /                             
+
+Filesystem     Type   Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2 btrfs  200G  1.5G  199G   1% /var
+/dev/nvme0n1p2 btrfs  200G  1.5G  199G   1% /
+/sys/block/nvme0n1 [none] mq-deadline kyber bfq  nr_requests=511 rq_affinity=1

@@ -1,0 +1,2 @@
+control-node	t4g.medium	us-west-2a	control-node
+metadata-node	r7g.large	us-west-2a	metadata-node

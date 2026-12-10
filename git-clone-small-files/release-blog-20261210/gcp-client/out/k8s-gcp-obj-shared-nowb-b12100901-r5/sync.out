@@ -1,0 +1,2 @@
+Synced /mnt/cl: open files, close flushes and directory lease records are durable on the storage servers in 3.132s.
+synced in 3.132 seconds

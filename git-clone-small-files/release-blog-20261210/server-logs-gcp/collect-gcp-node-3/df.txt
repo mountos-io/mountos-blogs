@@ -1,0 +1,10 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        29G  2.8G   26G  10% /
+tmpfs           3.9G     0  3.9G   0% /dev/shm
+tmpfs           1.6G 1008K  1.6G   1% /run
+tmpfs           5.0M     0  5.0M   0% /run/lock
+efivarfs        256K   32K  220K  13% /sys/firmware/efi/efivars
+/dev/sda16      881M   86M  734M  11% /boot
+/dev/sda15      105M  6.2M   99M   6% /boot/efi
+/dev/sdb         50G  8.8G   42G  18% /mnt/blockcache
+tmpfs           794M   12K  794M   1% /run/user/1001

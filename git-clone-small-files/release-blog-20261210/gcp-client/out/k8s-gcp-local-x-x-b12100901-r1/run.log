@@ -1,0 +1,8 @@
+LABEL RUN=k8s-gcp-local-x-x-b12100901-r1 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T09:20:50Z
+RUN k8s-gcp-local-x-x k8s-gcp-local-x-x-b12100901-r1 clone=36.98 sync=0.74 DURABLE=37.72 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T09:23:05Z

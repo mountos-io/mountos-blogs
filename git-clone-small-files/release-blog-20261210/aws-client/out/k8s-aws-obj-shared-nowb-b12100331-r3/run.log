@@ -1,0 +1,8 @@
+LABEL RUN=k8s-aws-obj-shared-nowb-b12100331-r3 FLOW=obj MODE=shared WB=nowb
+kernel=7.0.0-1021-aws nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T04:39:02Z
+RUN k8s-aws-obj-shared-nowb k8s-aws-obj-shared-nowb-b12100331-r3 clone=106.70 sync=0.10 DURABLE=106.80 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1294316721
+FSCK=clean
+end 2026-12-10T04:43:17Z

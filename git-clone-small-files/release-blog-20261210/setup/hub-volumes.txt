@@ -1,0 +1,5 @@
+total 24
+24 blog-blk-gcp-20261210 general
+23 blog-blk-aws-20261210 general
+22 blog-obj-gcp-20261210 general
+21 blog-obj-aws-20261210 general

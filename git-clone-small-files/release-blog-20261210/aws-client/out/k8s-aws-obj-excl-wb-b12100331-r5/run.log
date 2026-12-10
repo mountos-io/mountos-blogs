@@ -1,0 +1,8 @@
+LABEL RUN=k8s-aws-obj-excl-wb-b12100331-r5 FLOW=obj MODE=excl WB=wb
+kernel=7.0.0-1021-aws nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T05:22:18Z
+RUN k8s-aws-obj-excl-wb k8s-aws-obj-excl-wb-b12100331-r5 clone=75.10 sync=15.58 DURABLE=90.68 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1294316721
+FSCK=clean
+end 2026-12-10T05:26:15Z

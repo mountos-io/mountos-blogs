@@ -1,0 +1,281 @@
+LABEL RUN=go-gcp-obj-excl-wb-b12100819-r1 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:19:39Z
+RUN go-gcp-obj-excl-wb go-gcp-obj-excl-wb-b12100819-r1 clone=18.14 sync=14.12 DURABLE=32.26 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:20:53Z
+LABEL RUN=go-gcp-obj-excl-nowb-b12100819-r1 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T08:20:53Z
+RUN go-gcp-obj-excl-nowb go-gcp-obj-excl-nowb-b12100819-r1 clone=19.17 sync=22.70 DURABLE=41.87 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:22:16Z
+LABEL RUN=go-gcp-obj-shared-wb-b12100819-r1 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:22:16Z
+RUN go-gcp-obj-shared-wb go-gcp-obj-shared-wb-b12100819-r1 clone=41.18 sync=0.04 DURABLE=41.22 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:23:38Z
+LABEL RUN=go-gcp-obj-shared-nowb-b12100819-r1 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:23:38Z
+RUN go-gcp-obj-shared-nowb go-gcp-obj-shared-nowb-b12100819-r1 clone=41.45 sync=0.04 DURABLE=41.49 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:25:00Z
+LABEL RUN=go-gcp-blk-excl-wb-b12100819-r1 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:25:00Z
+RUN go-gcp-blk-excl-wb go-gcp-blk-excl-wb-b12100819-r1 clone=27.90 sync=0.09 DURABLE=27.99 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:26:05Z
+LABEL RUN=go-gcp-blk-shared-wb-b12100819-r1 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:26:06Z
+RUN go-gcp-blk-shared-wb go-gcp-blk-shared-wb-b12100819-r1 clone=42.46 sync=0.04 DURABLE=42.50 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:27:26Z
+LABEL RUN=go-gcp-local-x-x-b12100819-r1 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:27:26Z
+RUN go-gcp-local-x-x go-gcp-local-x-x-b12100819-r1 clone=14.44 sync=0.06 DURABLE=14.50 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:28:11Z
+LABEL RUN=go-gcp-obj-excl-wb-b12100819-r2 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:28:11Z
+RUN go-gcp-obj-excl-wb go-gcp-obj-excl-wb-b12100819-r2 clone=18.83 sync=2.39 DURABLE=21.22 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:29:12Z
+LABEL RUN=go-gcp-obj-excl-nowb-b12100819-r2 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T08:29:13Z
+RUN go-gcp-obj-excl-nowb go-gcp-obj-excl-nowb-b12100819-r2 clone=19.30 sync=10.61 DURABLE=29.91 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:30:23Z
+LABEL RUN=go-gcp-obj-shared-wb-b12100819-r2 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:30:23Z
+RUN go-gcp-obj-shared-wb go-gcp-obj-shared-wb-b12100819-r2 clone=43.62 sync=8.57 DURABLE=52.19 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:31:56Z
+LABEL RUN=go-gcp-obj-shared-nowb-b12100819-r2 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:31:57Z
+RUN go-gcp-obj-shared-nowb go-gcp-obj-shared-nowb-b12100819-r2 clone=42.38 sync=0.24 DURABLE=42.62 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:33:20Z
+LABEL RUN=go-gcp-blk-excl-wb-b12100819-r2 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:33:20Z
+RUN go-gcp-blk-excl-wb go-gcp-blk-excl-wb-b12100819-r2 clone=24.94 sync=0.42 DURABLE=25.35 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:34:23Z
+LABEL RUN=go-gcp-blk-shared-wb-b12100819-r2 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:34:23Z
+RUN go-gcp-blk-shared-wb go-gcp-blk-shared-wb-b12100819-r2 clone=42.34 sync=0.04 DURABLE=42.38 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:35:43Z
+LABEL RUN=go-gcp-local-x-x-b12100819-r2 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:35:43Z
+RUN go-gcp-local-x-x go-gcp-local-x-x-b12100819-r2 clone=14.59 sync=0.05 DURABLE=14.64 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:36:28Z
+LABEL RUN=go-gcp-obj-excl-wb-b12100819-r3 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:36:29Z
+RUN go-gcp-obj-excl-wb go-gcp-obj-excl-wb-b12100819-r3 clone=19.11 sync=11.70 DURABLE=30.81 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:37:40Z
+LABEL RUN=go-gcp-obj-excl-nowb-b12100819-r3 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T08:37:40Z
+RUN go-gcp-obj-excl-nowb go-gcp-obj-excl-nowb-b12100819-r3 clone=18.22 sync=13.50 DURABLE=31.73 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:38:52Z
+LABEL RUN=go-gcp-obj-shared-wb-b12100819-r3 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:38:52Z
+RUN go-gcp-obj-shared-wb go-gcp-obj-shared-wb-b12100819-r3 clone=40.69 sync=0.11 DURABLE=40.80 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:40:13Z
+LABEL RUN=go-gcp-obj-shared-nowb-b12100819-r3 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:40:13Z
+RUN go-gcp-obj-shared-nowb go-gcp-obj-shared-nowb-b12100819-r3 clone=42.83 sync=0.04 DURABLE=42.87 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:41:37Z
+LABEL RUN=go-gcp-blk-excl-wb-b12100819-r3 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:41:37Z
+RUN go-gcp-blk-excl-wb go-gcp-blk-excl-wb-b12100819-r3 clone=24.15 sync=0.09 DURABLE=24.24 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:42:39Z
+LABEL RUN=go-gcp-blk-shared-wb-b12100819-r3 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:42:39Z
+RUN go-gcp-blk-shared-wb go-gcp-blk-shared-wb-b12100819-r3 clone=40.94 sync=0.04 DURABLE=40.98 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:43:58Z
+LABEL RUN=go-gcp-local-x-x-b12100819-r3 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:43:58Z
+RUN go-gcp-local-x-x go-gcp-local-x-x-b12100819-r3 clone=14.55 sync=0.07 DURABLE=14.62 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:44:43Z
+LABEL RUN=go-gcp-obj-excl-wb-b12100819-r4 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:44:43Z
+RUN go-gcp-obj-excl-wb go-gcp-obj-excl-wb-b12100819-r4 clone=17.96 sync=27.67 DURABLE=45.63 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:46:09Z
+LABEL RUN=go-gcp-obj-excl-nowb-b12100819-r4 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T08:46:09Z
+RUN go-gcp-obj-excl-nowb go-gcp-obj-excl-nowb-b12100819-r4 clone=17.98 sync=21.63 DURABLE=39.61 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:47:29Z
+LABEL RUN=go-gcp-obj-shared-wb-b12100819-r4 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:47:30Z
+RUN go-gcp-obj-shared-wb go-gcp-obj-shared-wb-b12100819-r4 clone=41.44 sync=0.09 DURABLE=41.53 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:49:03Z
+LABEL RUN=go-gcp-obj-shared-nowb-b12100819-r4 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:49:03Z
+RUN go-gcp-obj-shared-nowb go-gcp-obj-shared-nowb-b12100819-r4 clone=43.20 sync=0.04 DURABLE=43.24 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:50:27Z
+LABEL RUN=go-gcp-blk-excl-wb-b12100819-r4 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:50:27Z
+RUN go-gcp-blk-excl-wb go-gcp-blk-excl-wb-b12100819-r4 clone=24.05 sync=0.06 DURABLE=24.11 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:51:29Z
+LABEL RUN=go-gcp-blk-shared-wb-b12100819-r4 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:51:29Z
+RUN go-gcp-blk-shared-wb go-gcp-blk-shared-wb-b12100819-r4 clone=41.76 sync=0.04 DURABLE=41.80 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:52:48Z
+LABEL RUN=go-gcp-local-x-x-b12100819-r4 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:52:48Z
+RUN go-gcp-local-x-x go-gcp-local-x-x-b12100819-r4 clone=14.41 sync=0.07 DURABLE=14.48 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:53:33Z
+LABEL RUN=go-gcp-obj-excl-wb-b12100819-r5 FLOW=obj MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:53:33Z
+RUN go-gcp-obj-excl-wb go-gcp-obj-excl-wb-b12100819-r5 clone=18.58 sync=6.34 DURABLE=24.92 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:54:39Z
+LABEL RUN=go-gcp-obj-excl-nowb-b12100819-r5 FLOW=obj MODE=excl WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive /]
+start 2026-12-10T08:54:39Z
+RUN go-gcp-obj-excl-nowb go-gcp-obj-excl-nowb-b12100819-r5 clone=18.55 sync=15.95 DURABLE=34.50 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:55:55Z
+LABEL RUN=go-gcp-obj-shared-wb-b12100819-r5 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:55:55Z
+RUN go-gcp-obj-shared-wb go-gcp-obj-shared-wb-b12100819-r5 clone=43.14 sync=2.13 DURABLE=45.27 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:57:22Z
+LABEL RUN=go-gcp-obj-shared-nowb-b12100819-r5 FLOW=obj MODE=shared WB=nowb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T08:57:22Z
+RUN go-gcp-obj-shared-nowb go-gcp-obj-shared-nowb-b12100819-r5 clone=42.94 sync=0.04 DURABLE=42.98 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:58:46Z
+LABEL RUN=go-gcp-blk-excl-wb-b12100819-r5 FLOW=blk MODE=excl WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring --exclusive / -o writeback_cache]
+start 2026-12-10T08:58:46Z
+RUN go-gcp-blk-excl-wb go-gcp-blk-excl-wb-b12100819-r5 clone=25.53 sync=0.11 DURABLE=25.64 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T08:59:49Z
+LABEL RUN=go-gcp-blk-shared-wb-b12100819-r5 FLOW=blk MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T08:59:49Z
+RUN go-gcp-blk-shared-wb go-gcp-blk-shared-wb-b12100819-r5 clone=44.31 sync=0.04 DURABLE=44.35 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T09:01:11Z
+LABEL RUN=go-gcp-local-x-x-b12100819-r5 FLOW=local MODE=x WB=x
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring]
+start 2026-12-10T09:01:11Z
+RUN go-gcp-local-x-x go-gcp-local-x-x-b12100819-r5 clone=14.46 sync=0.06 DURABLE=14.52 git_rc=0 sync_rc=0
+CHECK head=7b2881024c95a11ddb86663a616340aa3a88b67f files=15652 pack=458355888
+FSCK=clean
+end 2026-12-10T09:01:56Z
+MATRIX_DONE

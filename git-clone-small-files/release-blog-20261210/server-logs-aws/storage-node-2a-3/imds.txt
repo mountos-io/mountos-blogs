@@ -1,0 +1,4 @@
+instance-type=m8gn.large
+placement/availability-zone=us-west-2a
+instance-id=storage-node-2a-3
+local-ipv4=storage-node-2a-3.ip

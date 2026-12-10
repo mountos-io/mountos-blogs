@@ -1,0 +1,29 @@
+2026-12-10T02:34:24Z
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:   25365     232    0    0    0     0          0         0    25365     232    0    0    0     0       0          0
+  ens5: 1823407058 1311878    0    0    0     0          0         0  4573811   66256    0    0    0     0       0          0
+   7       0 loop0 498 0 29672 359 0 0 0 0 0 366 359 0 0 0 0 0 0
+   7       1 loop1 53 0 990 71 0 0 0 0 0 73 71 0 0 0 0 0 0
+   7       2 loop2 59 0 1614 50 0 0 0 0 0 47 50 0 0 0 0 0 0
+   7       3 loop3 11 0 28 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+   7       4 loop4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   7       5 loop5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   7       6 loop6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   7       7 loop7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ 259       0 nvme0n1 15988 6085 813668 14393 37554 9797 17331595 331518 0 27100 345911 0 0 0 0 0 0
+ 259       1 nvme0n1p1 15008 6064 732510 13700 37523 9764 17331160 331494 0 28318 345195 0 0 0 0 0 0
+ 259       2 nvme0n1p13 405 21 50328 348 25 25 330 17 0 268 366 0 0 0 0 0 0
+ 259       3 nvme0n1p15 207 0 12254 143 1 0 1 0 0 122 144 0 0 0 0 0 0
+some avg10=0.00 avg60=0.00 avg300=0.00 total=275926
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+some avg10=0.00 avg60=0.68 avg300=1.70 total=10757937
+full avg10=0.00 avg60=0.68 avg300=1.69 total=10694880
+MemTotal:       32238592 kB
+MemFree:        31495912 kB
+MemAvailable:   31395520 kB
+Buffers:            5164 kB
+Cached:           193164 kB
+SwapCached:            0 kB
+Active:           439544 kB
+Inactive:           8920 kB

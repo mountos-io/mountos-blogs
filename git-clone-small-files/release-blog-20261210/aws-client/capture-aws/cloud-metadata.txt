@@ -1,0 +1,7 @@
+aws instance-id: aws-client
+aws instance-type: c7gn.4xlarge
+aws ami-id: ami-0
+aws placement/availability-zone: us-west-2a
+aws placement/region: us-west-2
+aws local-ipv4: aws-client.ip
+aws network/interfaces/macs/: mac-1/

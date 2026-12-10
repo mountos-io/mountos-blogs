@@ -1,0 +1,27 @@
+NAME             ZONE        TYPE                SIZE_GB
+gcp-node-0        us-west1-a  pd-standard         30
+gcp-node-2        us-west1-a  pd-standard         30
+gcp-node-4        us-west1-a  pd-standard         30
+gcp-node-cache-0  us-west1-a  pd-ssd              50
+gcp-node-cache-2  us-west1-a  pd-ssd              50
+gcp-node-cache-4  us-west1-a  pd-ssd              50
+gcp-client  us-west1-a  hyperdisk-balanced  200
+gcp-node-1        us-west1-b  pd-standard         30
+gcp-node-3        us-west1-b  pd-standard         30
+gcp-node-5        us-west1-b  pd-standard         30
+gcp-node-cache-1  us-west1-b  pd-ssd              50
+gcp-node-cache-3  us-west1-b  pd-ssd              50
+gcp-node-cache-5  us-west1-b  pd-ssd              50
+NAME             ZONE        MACHINE_TYPE     DISK_SIZE_GB  STATUS
+gcp-node-0        us-west1-a  n2-standard-2    30            RUNNING
+gcp-node-2        us-west1-a  n2-standard-2    30            RUNNING
+gcp-node-4        us-west1-a  n2-standard-2    30            RUNNING
+gcp-client  us-west1-a  c4a-standard-16  200           RUNNING
+gcp-node-1        us-west1-b  n2-standard-2    30            RUNNING
+gcp-node-3        us-west1-b  n2-standard-2    30            RUNNING
+gcp-node-5        us-west1-b  n2-standard-2    30            RUNNING
+provisionedIops: '4200'
+provisionedThroughput: '440'
+sizeGb: '200'
+type: https://www.googleapis.com/compute/v1/projects/gcp-project/zones/us-west1-a/diskTypes/hyperdisk-balanced
+US-WEST1	

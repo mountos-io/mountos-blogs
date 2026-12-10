@@ -1,0 +1,4 @@
+machine-type: projects/000000000000/machineTypes/c4a-standard-16
+zone: projects/000000000000/zones/us-west1-a
+name: gcp-client
+cpu-platform: Google Axion

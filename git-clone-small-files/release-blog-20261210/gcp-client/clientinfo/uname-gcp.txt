@@ -1,0 +1,1 @@
+Linux gcp-client 7.3.8-300.fc45.aarch64 #1 SMP PREEMPT_DYNAMIC Sun Dec  6 17:53:55 UTC 2026 aarch64 GNU/Linux

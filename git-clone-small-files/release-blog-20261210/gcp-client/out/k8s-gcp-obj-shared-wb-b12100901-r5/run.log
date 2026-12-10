@@ -1,0 +1,8 @@
+LABEL RUN=k8s-gcp-obj-shared-wb-b12100901-r5 FLOW=obj MODE=shared WB=wb
+kernel=7.3.8-300.fc45.aarch64 nproc=16
+mountos=mountos 1.31.0 sha256=9ded1687fe00dd88 flags=[--no-io-uring -o writeback_cache]
+start 2026-12-10T10:33:17Z
+RUN k8s-gcp-obj-shared-wb k8s-gcp-obj-shared-wb-b12100901-r5 clone=92.80 sync=0.07 DURABLE=92.87 git_rc=0 sync_rc=0
+CHECK head=f81a9c5f95912fd97b7c8aa4966301aeae84a253 files=31266 pack=1296578544
+FSCK=clean
+end 2026-12-10T10:36:43Z

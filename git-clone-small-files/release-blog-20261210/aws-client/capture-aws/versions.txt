@@ -1,0 +1,41 @@
+== versions
+mountos 1.31.0
+9ded1687fe00dd88de0f4f42791e9659339c331f203ee1ece9c764f6df17a1cd  /usr/local/bin/mountos
+git version 2.53.0
+fusermount3 version: 3.18.2
+fio-3.41
+Python 3.14.4
+== fuse
+N
+Y
+0
+10275
+10275
+allow_sys_admin_access
+enable_uring
+inval_wq
+max_user_bgreq
+max_user_congthresh
+== limits
+real-time non-blocking time  (microseconds, -R) unlimited
+core file size              (blocks, -c) 0
+data seg size               (kbytes, -d) unlimited
+scheduling priority                 (-e) 0
+file size                   (blocks, -f) unlimited
+pending signals                     (-i) 116122
+max locked memory           (kbytes, -l) 8192
+max memory size             (kbytes, -m) unlimited
+open files                          (-n) 1024
+pipe size                (512 bytes, -p) 8
+POSIX message queues         (bytes, -q) 819200
+real-time priority                  (-r) 0
+stack size                  (kbytes, -s) 8192
+cpu time                   (seconds, -t) unlimited
+max user processes                  (-u) 116122
+virtual memory              (kbytes, -v) unlimited
+file locks                          (-x) unlimited
+== pkgs
+fuse3 3.18.2-1
+git 1:2.53.0-1ubuntu1.2
+linux-image-7.0.0-1021-aws 7.0.0-1021.22
+linux-image-aws 7.0.0-1021.22
